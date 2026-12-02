@@ -5,7 +5,6 @@ This Cisco Packet Tracer home lab demonstrates the implementation and verificati
 
 ## Network topology
 
-```mermaid
 graph TD
  R1 ---|10.0.12.0/30| R2
  R1 ---|10.0.13.0/30| R3
@@ -40,12 +39,10 @@ Default gateways: PC0 — 192.168.20.1; PC1 — 192.168.30.1.
 
 ## Verification commands
 
-```text
 show ip interface brief
 show ip protocols
 show ip eigrp neighbors
 show ip route
-```
 
 Host connectivity was tested using `ping` and `tracert` in both directions.
 
